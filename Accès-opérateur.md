@@ -6,7 +6,7 @@ Si vous êtes qualifié "Vérifications et mesures des systèmes de ventilation 
 Lors de la création de votre compte, vous recevrez un e-mail pour vous permettre de valider la création de votre compte et choisir votre mot de passe personnel
 
 ***
-> ### Création et activation de votre compte
+### 1. Création et activation de votre compte
 Votre compte sur l’Observatoire National Ventilation est créé à l’initiative de votre organisme de qualification, suite à l’obtention de votre qualification 8741. Vous êtes prévenu de la création de votre compte par un email intitulé “Activation de votre compte Observatoire National Ventilation” envoyé à l’adresse email que vous avez fournie à votre organisme de qualification.
 
 Cet email contient un lien vous permettant d’activer votre compte et de définir votre mot de passe. Si le lien ne vous permet pas d'accéder à la page d'initialisation du mot de passe, veuillez le copier coller directement dans votre navigateur.
@@ -21,17 +21,17 @@ Vous êtes ensuite invité à vous connecter à votre compte avec votre numéro 
 ! [ONV login page]
 
 ***
-> ### Modifier votre profil
+### 2. Modifier votre profil
 En cliquant dans le menu du site sur “Compte” puis sur “Profil” vous accédez à vos informations de profil.
 ! [ONV profile page]
 Vos informations de profil proviennent des informations dont dispose votre organisme de qualification. Les informations qui apparaissent sur fond gris (Nom, Prénom, Nom de Société, Siret, Département, Région) ne sont pas modifiable, hormi par l’organisme de qualification. Les informations sur fond blanc (adresse email, téléphone, adresse) sont modifiables : n’hésitez pas à les mettre à jour si nécessaire, et notamment votre adresse email si vous en changez afin que vous puissiez toujours recevoir les informations venant de l’Observatoire National Ventilation. Cliquez sur le bouton “Sauvegarder” en bas de l’écran après avoir modifié une de ces informations pour valider votre changement.
 
 ***
-> ### Publier un résultat de contrôle
+### 3. Publier un résultat de contrôle
 
 La publication de vos résultats de contrôle de ventilation RE2020 est une obligation réglementaire. Il existe deux moyens de la réaliser : par import d’un fichier Excel par contrôle ou par l’utilisation d’un logiciel du marché commercial conçu pour alimenter l’Observatoire.
 
->> *  #### Import d’un fichier
+>> #### 3.1 Import d’un fichier
 
 Pour chacun de vos contrôles de ventilation RE2020, vous devez remplir ce fichier avec les données attendues par l’Observatoire National Ventilation.
 
@@ -60,11 +60,11 @@ Dans un cas particulier, votre contrôle s’importe correctement, mais un messa
 Dans le cas où le contrôle que vous essayez d’importer présente les mêmes références de rapport, identifiant du bâtiment et identifiant du système de ventilation qu’un contrôle déjà publié, un message d’erreur vous en informera et vous invitera à utiliser plutôt la fonction de mise à jour d’un contrôle si cela était votre intention.
 
 
->> *  #### Publication via un logiciel
+>> #### 3.2 Publication via un logiciel
 Vous pouvez aussi publier les contrôles de ventilation par l’intermédiaire d’un logiciel du marché disposant des fonctionnalités nécessaires pour communiquer avec l’Observatoire National Ventilation, si vous en disposez. Dans ce cas référez-vous au mode d’emploi de votre logiciel pour savoir comment réaliser vos publications par ce moyen. A noter que le logiciel devra pour votre première publication vous rediriger vers votre compte sur le site de Observatoire National Ventilation afin que vous donniez votre autorisation à votre logiciel de publier vos contrôles sur votre compte.
 
 ***
-> ### Consulter vos résultats de contrôle
+### 4. Consulter vos résultats de contrôle
 Connectez vous sur le site de l’Observatoire National Ventilation, et cliquez sur “Mes contrôles de ventilation” dans le menu.
 [All reports]
 Vous visualisez ainsi la liste complète des contrôles de ventilation que vous avez publiés, avec les information suivantes : * la référence du rapport * le nom de l’opération * l’identifiant du bâtiment, * l’identifiant du système de ventilation * le code postal de l’opération * la date de vérification sur site * la conformité réglementaire du système * et la date de création du contrôle sur l’Observatoire National Ventilation.
@@ -72,7 +72,7 @@ Vous visualisez ainsi la liste complète des contrôles de ventilation que vous 
 Pour chacun de vos contrôles, vous avez accès à droite à un bouton “Editer” qui vous permet de mettre à jour le contrôle en important un fichier de contrôle.
 
 ***
-> ### Mettre à jour un de vos résultats de contrôle
+### 5. Mettre à jour un de vos résultats de contrôle
 Au clic sur le bouton “Editer” au bout de ligne d’un de vos contrôles dans la section “Mes contrôles de ventilation”, une fenêtre s’ouvre vous invitant à sélectionner un fichier de contrôle, de la même façon que pour l’import d’un nouveau contrôle.
 
 Lorsque vous avez sélectionné un fichier et validé l’import, l’Observatoire National Ventilation vérifie que la référence du rapport, l’identifiant du bâtiment et l’identifiant du système de ventilation correspondent bien à ceux du contrôle sélectionné. Dans le cas contraire, un message d’erreur vous en avertira, et vous invitera soit à sélectionner un fichier correct soit à importer un nouveau contrôle si cela était votre intention.
