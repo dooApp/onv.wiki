@@ -31,7 +31,7 @@ Vos informations de profil proviennent des informations dont dispose votre organ
 
 La publication de vos résultats de contrôle de ventilation RE2020 est une obligation réglementaire. Il existe deux moyens de la réaliser : par import d’un fichier Excel par contrôle ou par l’utilisation d’un logiciel du marché commercial conçu pour alimenter l’Observatoire.
 
->> #### Import d’un fichier
+>> *  #### Import d’un fichier
 
 Pour chacun de vos contrôles de ventilation RE2020, vous devez remplir ce fichier avec les données attendues par l’Observatoire National Ventilation.
 
@@ -60,7 +60,7 @@ Dans un cas particulier, votre contrôle s’importe correctement, mais un messa
 Dans le cas où le contrôle que vous essayez d’importer présente les mêmes références de rapport, identifiant du bâtiment et identifiant du système de ventilation qu’un contrôle déjà publié, un message d’erreur vous en informera et vous invitera à utiliser plutôt la fonction de mise à jour d’un contrôle si cela était votre intention.
 
 
->> #### Publication via un logiciel
+>> *  #### Publication via un logiciel
 Vous pouvez aussi publier les contrôles de ventilation par l’intermédiaire d’un logiciel du marché disposant des fonctionnalités nécessaires pour communiquer avec l’Observatoire National Ventilation, si vous en disposez. Dans ce cas référez-vous au mode d’emploi de votre logiciel pour savoir comment réaliser vos publications par ce moyen. A noter que le logiciel devra pour votre première publication vous rediriger vers votre compte sur le site de Observatoire National Ventilation afin que vous donniez votre autorisation à votre logiciel de publier vos contrôles sur votre compte.
 
 ***
