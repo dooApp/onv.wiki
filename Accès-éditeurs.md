@@ -1,26 +1,26 @@
 ***
-**Accès éditeurs**
+### Accès éditeurs
 ***
 L'Observatoire National Ventilation propose une API permettant l'intégration avec des logiciels tiers.
 
 Pour pouvoir utiliser l'API de l'Observatoire, il est d'abors nécessaire de créer un compte Edtieur.
 ***
-> ### Création de compte éditeur
+### 1. Création de compte éditeur
 Pour créer votre compte Editeur, rendez-vous sur l'Observatoire, cliquez sur le menu "Compte" puis sur "Créer un compte éditeur".
 
 Remplissez ensuite le formulaire en renseignant toutes les informations demandées. Vous recevrez alors un email pour valider la création de votre compte éditeur et choisir votre mot de passe pour sécuriser l'accès à votre compte.
 
-> ### API Reference
+### 2. API Reference
 
 L'API de l'Observatoire National Ventilation est une API REST.
 
->>   **Authentification**
+2.1  **Authentification**
 
 ! [Generate a secret key]
 
 Cliquez alors sur le bouton "Générer la clé secrète" pour obtenir la clé secrète de votre application.
 
-> **Attention** c'est la seule fois où votre clé secrète sera affichée. Veillez à la sauvegarder immédiatement de manière sécurisée. Il ne sera ensuite plus possible de l'afficher.
+**Attention:** c'est la seule fois où votre clé secrète sera affichée. Veillez à la sauvegarder immédiatement de manière sécurisée. Il ne sera ensuite plus possible de l'afficher.
 
 L'authentification est réalisée via HTTP Basic Auth. Dans les requêtes envoyées à l'API, spécifiez votre nom de logiciel comme nom d'utilisateur Basic Auth et votre clé secrète comme mot de passe.
 
